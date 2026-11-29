@@ -1,6 +1,5 @@
 import { defineTool, fail } from '@kotilo/kit-core';
 
-// a type alias, not an interface: defineTool<O> needs O to be assignable to Record<string, …>
 type Opts = { sep: string };
 
 // letters NFD can't split into base + mark
